@@ -1,4 +1,4 @@
-# Bashtop 2
+# CoreWatch
 
 **Cross-platform terminal system monitor written in C++.**
 
